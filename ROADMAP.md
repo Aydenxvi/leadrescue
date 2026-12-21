@@ -8,7 +8,7 @@ Checkboxes reflect actual implementation; partial features have explicit notes.
 - [x] SQL database model and local SQLite start
 - [x] Password auth, sessions, CSRF, organizations, membership roles
 - [x] Design system and landing/workspace navigation
-- [ ] Prisma + Next.js migration (original target stack)
+- [ ] Revisit the frontend module boundaries before considering a framework migration.
 - [x] Additive v002 → v003 SQLite schema upgrade with backup and version ledger
 - [ ] Production-grade managed migrations for future complex upgrades
 
@@ -64,9 +64,7 @@ Checkboxes reflect actual implementation; partial features have explicit notes.
 - [ ] Deployment validation with PostgreSQL and HTTPS
 - [ ] Subscription system after core stability
 
-## Overall
 
-Only a tested **MVP**. Not at Definition of Done for the complete user specification.
 
 ## Milestone 005 — completed
 

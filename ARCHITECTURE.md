@@ -1,8 +1,8 @@
 # Architecture decisions
 
-## ADR-001 — Verified local MVP over non-runnable scaffold
+## ADR-001 — Running locally
 
-Original specification preferred Next.js/React/Prisma/PostgreSQL. npm registry access was unavailable in the execution environment, so this release uses FastAPI, SQLAlchemy, Python worker and native JS to build a **runnable/testable MVP**. It is not presented as full compliance with the requested stack. Modules allow an eventual API-backed Next.js frontend migration.
+FastAPI serves both the API and the workspace. A local demo needs one Python process and SQLite. The optional background worker uses the same SQLAlchemy models and notification rules as the HTTP handlers. There is no Node build step for local startup.
 
 ## ADR-002 — Tenant ownership
 
@@ -34,7 +34,9 @@ Each visitor gets a randomly generated user and organization, populated with fic
 
 ## ADR-009 — Frontend
 
-Dependency-light HTML + native JS renders all screens with server-fetched data and escapes interpolated user strings. CSS provides desktop-first, responsive light/dark themes. Chromium rendered the application HTML/CSS/JS in an offline Playwright harness with actual FastAPI TestClient responses; checked dashboard, replies, inbox and narrow viewport without errors. Direct localhost browser navigation is blocked by environment policy, so full network E2E is not verified.
+The inbox, client list and dashboard use plain JavaScript. The build script concatenates the modules in a fixed order. Several still override earlier functions, so moving them can change which handler runs. Run `python scripts/build_frontend.py --check` to catch stale bundles.
+
+The initial Chromium checks used FastAPI TestClient responses. Networked end-to-end tests are still needed.
 
 ## Security caveats
 

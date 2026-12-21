@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/Aydenxvi/leadrescue/actions/workflows/tests.yml/badge.svg)](https://github.com/Aydenxvi/leadrescue/actions)
 
-A small CRM for teams that share an inbox. The main question is simple. Which customer is still waiting, and who should reply?
+A shared inbox for a small support team. You can see who is waiting, how long they have waited and who is handling the conversation. An internal note leaves the reply timer running.
 
 ![Conversation list, message thread and contact details](screenshots/v011-inbox.png)
 

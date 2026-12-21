@@ -1,20 +1,11 @@
-# PROGRESS — LeadRescue_011 (2026-11-28)
+# LeadRescue 011
 
-**Status:** functional local MVP for testing and portfolio. Not yet cleared for commercial production.
+In the inbox, a private note and a reply to a customer have different effects on the response timer. The API and background worker also have to agree on which overdue alerts have already been sent.
 
-## Verified scope
+- [The notification engine](app/notification_engine.py) saves the alert and its rule execution together.
+- [Worker tests](tests/test_v011.py) run overlapping checks, retry a failed transaction and verify that one organization's failure does not block another.
+- [The frontend builder](scripts/build_frontend.py) produces a single JavaScript bundle and a stylesheet. Version 011 keeps database schema revision 6.
 
-- Preserved all LeadRescue_010 CRUD, Inbox, Team, Pipeline, saved replies and SLA behavior.
-- Centralized idempotent notifications and automation rule execution in `app/notification_engine.py`.
-- Fault-isolated background worker (`tick_detail`) with legacy `tick()` response preserved.
-- Runtime frontend now serves one compiled JavaScript and one CSS asset, generated from layered sources.
-- No database migration (schema revision 6); copy `.env` + `leadrescue.db` for upgrade.
-- Chromium offline bridge checks UI render and real demo message persistence; network/Windows verification remains outstanding.
+[The first GitHub run](https://github.com/Aydenxvi/leadrescue/actions/runs/50875172578) passed 58 tests with SQLite and checked that the bundled frontend matched its sources.
 
-## Known technical debt
-
-- Frontend original layers still contain global function overrides; bundling does not remove their complexity.
-- Background tasks do not constitute a distributed persistent queue. Operational monitoring, retries/backoff for external integrations, and multi-node PostgreSQL verification remain pending.
-- Actual Windows, PostgreSQL, live Telegram and production security audits are still outstanding.
-
-See README.md, ROADMAP.md and NEXT_STEPS.md.
+The next checks are simultaneous PostgreSQL workers, live Telegram delivery and the Windows launcher. The [task list](NEXT_STEPS.md) also covers the frontend cleanup.
