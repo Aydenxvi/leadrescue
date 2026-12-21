@@ -1,0 +1,280 @@
+/* LeadRescue 009 — NAVY / AMBER / ICE. Independent visual identity, neutral CRM canvas.
+   Loaded after legacy styles; no new dependencies and no database changes. */
+body.workspace {
+  --paper:#e9edf3; --white:#fff; --surface:#fff; --surface2:#f4f7fb;
+  --surface3:#edf2f8; --ink:#172b47; --muted:#697c92;
+  --line:#dce5ef; --accent:#244a79; --accentLight:#e9f2fb;
+  --accentSoft:#e7f3fa; --v5-forest:#1b3455; --v5-jade:#315d93;
+  --v5-lime:#edb153; --v5-line:#dce5ef; --v5-surface:#fff;
+  --v5-muted:#74849b; --v6-ink:#172b47; --v6-muted:#697c92;
+  --v6-green:#204b7e; --v6-lime:#e8a746; --v6-line:#dce5ef;
+  --lr9-navy:#182f4d; --lr9-navy2:#284e7b; --lr9-amber:#edb053;
+  --lr9-ice:#75c5e6; --lr9-violet:#8984d3; --lr9-coral:#e58e88;
+  --lr9-text:#172b47; --lr9-subtle:#667a92;
+  background:radial-gradient(circle at 85% 0%,#e3eef7 0,transparent 48%),#e8edf3;
+  color:var(--ink); color-scheme:light;
+}
+body.workspace .main-area {background:#f5f8fc;border:1px solid #ffffff;box-shadow:0 24px 65px #172d4c0d;}
+body.workspace .sidebar {background:#f9fbff;border-color:#dce5ef;box-shadow:0 25px 78px #172d4c35;}
+body.workspace .topbar.v6-topbar {border-bottom-color:#dce5ef;}
+.workspace .brand-logo {background:#1c385e;box-shadow:inset 0 0 0 1px #ffffff25;}
+.workspace .brand-logo::before {color:#ffcf81;}
+.workspace .brand-period {color:#e9a746;}
+.workspace .v6-top-nav .v6-nav-link {color:#5c6f89;}
+.workspace .v6-top-nav .v6-nav-link.active {background:#1a3456;color:#fff;box-shadow:0 6px 15px #182f4d20;}
+.workspace .v6-top-nav .v6-nav-link:not(.active):hover {background:#e4edf8;color:#204b7f;}
+.workspace .global-search, .workspace .topbar .icon-button, .workspace .profile-chip {
+  background:#fff;border-color:#dce5ef;color:#315071;
+}
+.workspace .global-search input {color:#172b47;}
+.workspace .global-search:focus-within {border-color:#7bb6dc;box-shadow:0 0 0 3px #75c5e62b;}
+.workspace .avatar, .workspace .side-footer .avatar {background:#24466e;color:#fff;}
+.workspace .v6-page-top h1, .workspace .page-header h1 {color:#172b47;letter-spacing:-.048em;}
+.workspace .v6-page-top p,.workspace .page-header p {color:#718197;}
+.workspace .panel,.workspace .v6-metric,.workspace .v5-mini-stat,.workspace .lr7-stat,
+.workspace .lr7-team-member,.workspace .v5-kanban-card {background:#fff;border-color:#dce5ef;box-shadow:0 6px 20px #182e4c08;}
+.workspace .panel-head h3,.workspace .v6-panel-heading h2 {color:#172b47;}
+.workspace .v6-panel-heading p,.workspace .panel-head small {color:#7c8b9d;}
+.workspace .btn-primary, .workspace .btn-dark,.workspace .refined-chat .chat-compose .btn {
+  background:#244a79;color:#fff;border-color:#244a79;
+}
+.workspace .btn-primary:hover,.workspace .btn-dark:hover,.workspace .refined-chat .chat-compose .btn:hover {background:#183957;border-color:#183957;}
+.workspace .btn-ghost,.workspace .btn-light {background:#f0f5fb;color:#294b72;border:1px solid #d6e3f1;}
+.workspace .btn-ghost:hover,.workspace .btn-light:hover {background:#e5eef9;}
+.workspace .btn-outline {color:#294b72;border-color:#a9c0d7;}
+.workspace .btn-danger {background:#fff0ed;color:#b44d48;border-color:#f6d9d5;}
+.workspace input,.workspace select,.workspace textarea {border-color:#d8e3ee;background:#fff;color:#172b47;}
+.workspace input:focus,.workspace select:focus,.workspace textarea:focus {border-color:#6badd6;box-shadow:0 0 0 3px #74c3e52a;}
+.workspace button:focus-visible,.workspace a:focus-visible,.workspace select:focus-visible,
+.workspace input:focus-visible,.workspace textarea:focus-visible {outline:2px solid #e6aa4b;outline-offset:3px;}
+.workspace .v6-live-label {border-color:#d6e6f6;background:#e8f2fc;color:#315e8a;}
+.workspace .v6-text-link,.workspace .link {color:#285d93;}
+.workspace .v6-text-link:hover,.workspace .link:hover {color:#c0781d;}
+.workspace .demo-banner {background:#eaf3ff;border-color:#d8e7f8;color:#34597f;}
+.workspace .demo-banner strong {color:#1b4169;}
+.workspace .demo-banner button {color:#325b83;}
+/* Multicolour data visualisation: stage-by-stage, never decorative bars. */
+.workspace .v6-chart-panel {position:relative;overflow:hidden;}
+.workspace .v6-chart-panel::before {content:"";position:absolute;right:18px;top:14px;width:98px;height:3px;border-radius:99px;background:linear-gradient(90deg,#74c5e6 0 38%,#ecaf52 38% 72%,#8881ca 72%);}
+.workspace .v6-chart-area {padding-top:12px;}
+.workspace .v6-bar-track {background:repeating-linear-gradient(165deg,#f5f8fc 0 5px,#e8f0f8 5px 6px,#f4f8fd 6px 10px);border-color:#dfeaf4;}
+.workspace .v6-bar-group {--lr9-stage:#638cb8;--lr9-stageSoft:#a3c8e6;}
+.workspace .v6-bar-soft {background:linear-gradient(180deg,color-mix(in srgb,var(--lr9-stageSoft),transparent 14%),color-mix(in srgb,var(--lr9-stageSoft),white 65%));}
+.workspace .v6-bar-solid {background:linear-gradient(180deg,var(--lr9-stage),color-mix(in srgb,var(--lr9-stage),white 26%));box-shadow:none;}
+.workspace .v6-bar-count {background:#1d395e;color:#fff;}
+.workspace .v6-bar-name {color:#5e7188;font-weight:650;}
+.workspace .v6-ring-center strong {color:#182f4d;}
+.workspace .v6-ring-center span {color:#687b91;}
+.workspace .v6-source-name {color:#62748a;}
+.workspace .v6-distribution .v6-source-val {color:#233c5e;}
+.workspace .v6-metric {border-top:3px solid #79c6e2;}
+.workspace .v6-metric-grid>.v6-metric:nth-child(2) {border-top-color:#e8ac4d;}
+.workspace .v6-metric-grid>.v6-metric:nth-child(3) {border-top-color:#867fce;}
+.workspace .v6-metric-label,.workspace .v6-metric-main {color:#223854;}
+.workspace .v6-metric-icon {color:#437fac;}
+.workspace .v6-metric-grid>.v6-metric:nth-child(2) .v6-metric-icon {color:#ba7a22;}
+.workspace .v6-metric-grid>.v6-metric:nth-child(3) .v6-metric-icon {color:#7974ba;}
+.workspace .v6-metric-note {color:#798ba1;}
+.workspace .v6-progress {background:#edf2fa;border-color:#e1eaf5;}
+.workspace .v6-progress>span {background:linear-gradient(90deg,#7fcbe4,#356fa7);}
+.workspace .v6-metric-grid>.v6-metric:nth-child(2) .v6-progress>span {background:linear-gradient(90deg,#f9dfab,#e7aa50);}
+.workspace .v6-metric-grid>.v6-metric:nth-child(3) .v6-progress>span {background:linear-gradient(90deg,#c3bdf1,#8580c9);}
+.workspace .v6-client {background:#fafdff;border-color:#e1eaf3;}
+.workspace .v6-client:hover {background:#ecf4fe;}
+.workspace .v6-client-icon,.workspace .person-icon,.workspace .inbox-avatar,.workspace .lr7-initials {background:#e3effc;color:#234e80;}
+.workspace .v6-client-detail strong {color:#5276ab;}
+.workspace .v6-client-detail small,.workspace .v6-client-main small {color:#7f8fa2;}
+.workspace .v6-client-chevron {color:#af792e;}
+/* A distinct dark navy command centre with amber and ice accents. */
+.workspace .v6-operations {background:radial-gradient(circle at 92% 2%,#345980 0,transparent 48%),linear-gradient(155deg,#1a3558,#102740 70%);border:1px solid #31577f;color:#fff;box-shadow:0 14px 34px #122c4b18;}
+.workspace .v6-operations-title h3 {color:#fff;}
+.workspace .v6-operations-title span,.workspace .v6-operation-sub {color:#b7cfe5;}
+.workspace .v6-status-light {color:#ffce7d;background:#ffffff15;}
+.workspace .v6-action {background:#ffffff11;border-color:#abc8e82b;color:#f2f7ff;}
+.workspace .v6-action:hover {background:#ffffff23;}
+.workspace .v6-action:nth-child(odd)>span {color:#f1b760;}
+.workspace .v6-action:nth-child(even)>span {color:#88d3eb;}
+.workspace .v6-action strong {color:#f1f6ff;}
+.workspace .v6-action small,.workspace .v6-operations-footer {color:#b1c6de;}
+.workspace .v6-operations-footer {border-color:#ffffff2c;}
+.workspace .v6-status-dot {background:#f0b357;}
+/* Team, notifications, activity, settings */
+.workspace .lr8-label {background:#ecf2fc;color:#2a5386;}
+.workspace .lr8-check {background:#f8fafe;}
+.workspace .lr8-day input:checked+span {background:#e9f2ff;color:#2c5485;border-color:#9dbce5;}
+.workspace .lr8-day input:focus-visible+span {outline-color:#e7a748;}
+.workspace .lr8-check input,.workspace .lr7-avail-switch input {accent-color:#244a79;}
+.workspace .lr8-policy-step b,.workspace .lr8-event-icon {background:#e9f2fc;color:#2f5989;}
+.workspace .lr8-audit-search {background:#f8faff;}
+.workspace .lr7-team-member {background:#f9fbfe;}
+.workspace .lr7-role-pill {background:#fff;color:#59708c;}
+.workspace .lr7-loadtrack {background:#e6edf6;border-color:#d5e2ef;}
+.workspace .lr7-loadtrack i {background:linear-gradient(90deg,#76c3e6,#386f9d);}
+.workspace .lr7-switch-tabs {background:#f0f4f9;}
+.workspace .lr7-switch-tabs button.active {background:#244a79;color:#fff;}
+.workspace .lr7-notification-item.is-unread {background:linear-gradient(90deg,#eaf2fc,transparent 70%);}
+.workspace .lr7-notify-icon {background:#edf1f6;color:#647a94;}
+.workspace .lr7-notification-item.is-unread .lr7-notify-icon {background:#e4eefc;color:#2d5b8c;}
+.workspace .lr7-member-numbers>div {background:#fff;}
+/* CRM, Inbox and Kanban details. High/overdue remain independently visible. */
+.workspace .v5-mini-icon {background:#e8f1fb;color:#2b5c8f;}
+.workspace .v5-stat-strip>.v5-mini-stat:nth-child(2) .v5-mini-icon {background:#fff3dc;color:#b97820;}
+.workspace .v5-stat-strip>.v5-mini-stat:nth-child(3) .v5-mini-icon {background:#fff0ee;color:#b45851;}
+.workspace .v5-stat-strip>.v5-mini-stat:nth-child(4) .v5-mini-icon {background:#eeeafd;color:#7466b1;}
+.workspace .v5-mini-stat strong,.workspace .value-col {color:#1d3859;}
+.workspace .crm-filterbar,.workspace .refined-table .data-table thead th {background:#f4f7fc;border-color:#dce6f1;}
+.workspace .crm-filterbar select,.workspace .pipeline-controls select,.workspace .table-assignee {background:#fff;color:#28425f;border-color:#d9e4ef;}
+.workspace .count-chip {background:#e6effb;color:#2c5486;}
+.workspace .row-details {background:#edf4fd;color:#2c578c;border-color:#d6e5f5;}
+.workspace .row-details:hover {background:#e2eefc;}
+.workspace .refined-table tr:hover td {background:#f4f8ff;}
+.workspace .refined-table .data-table th {color:#5e7189;}
+.workspace .refined-inbox {background:#fff;border-color:#dce5f0;}
+.workspace .refined-inbox .inbox-list,.workspace .refined-inbox .chat-window,.workspace .refined-inbox .profile-panel {background:#f9fbff;border-color:#e2eaf3;}
+.workspace .refined-inbox .inbox-item {color:#223d60;}
+.workspace .refined-inbox .inbox-item:hover {background:#eff5fd;}
+.workspace .refined-inbox .inbox-item.active {background:#e7f1fd;border-color:#c5daef;}
+.workspace .refined-inbox .inbox-filters .filter-chip {background:#fff;color:#54708e;border-color:#dbe6f2;}
+.workspace .refined-inbox .inbox-filters .filter-chip.active {background:#234978;border-color:#234978;color:#fff;}
+.workspace .refined-inbox .inbox-list-title .icon-button {background:#eaf3fb;color:#2c5a8d;}
+.workspace .channel-dot {background:#71bfdd;}
+.workspace .refined-chat .chat-head,.workspace .refined-chat .chat-compose {background:#fff;border-color:#dce6f0;}
+.workspace .refined-chat .chat-messages {background:linear-gradient(180deg,#fafdff,#f0f6fe);}
+.workspace .refined-chat .bubble.outgoing {background:#244b79;color:#fff;}
+.workspace .refined-chat .bubble.incoming {background:#eaf2fc;color:#243e60;}
+.workspace .refined-chat .bubble.note {background:#fff1d6;color:#80591d;}
+.workspace .refined-profile {background:#f9fbff!important;}
+.workspace .refined-profile .profile-hero .person-icon {background:#e5effc;color:#285383;}
+.workspace .refined-profile .profile-section {border-color:#e0e9f3;}
+.workspace .refined-profile .profile-section h4 {color:#3a618e;}
+.workspace .refined-profile .profile-field strong {color:#1c3452;}
+.workspace .lr8-sla-label {color:#5b7698;}
+.workspace .inbox-item.active .lr8-sla-label {color:#325e93;}
+.workspace .v6-assignment-tools {background:#e8f1fc;border-color:#cfdff0;}
+.workspace .v6-assignment-tools span {color:#56718e;}
+.workspace .v6-assignment-controls select {background:#fff;}
+.workspace .pipeline-summary .pipeline-summary-primary {background:linear-gradient(125deg,#203e65,#2e5d90);}
+.workspace .pipeline-kicker {color:#f5c879;}
+.workspace .pipeline-summary-primary small {color:#c3daf2;}
+.workspace .pipeline-summary-secondary strong {color:#203b5e;}
+.workspace .pipeline-summary>div {border-color:#dbe6f1;}
+.workspace .kanban-col,.workspace .v5-kanban-col {background:#eef4fa;border-color:#d8e4ef;}
+.workspace .kanban-head span {background:#dfeaf9;color:#2c5788;}
+.workspace .v5-kanban-card {border-left:3px solid #7ac4df;}
+.workspace .v5-kanban-card:has(.pill.high) {border-left-color:#e59887;}
+.workspace .v5-kanban-card:has(.pill.normal) {border-left-color:#e6b05b;}
+.workspace .v5-kanban-card:hover {border-color:#97b6d9;}
+.workspace .reply-card {background:#f9fbfe;border-color:#dce6f1;}
+.workspace .reply-eyebrow {background:#e6f1fc;color:#305e90;}
+.workspace .nav-item.active {background:#1f426c;color:#fff;}
+.workspace .nav-item:not(.active):hover {background:#e9f2fc;color:#2e5380;}
+.workspace .org-switch {background:#edf3fa;border-color:#d8e4ef;}
+.workspace .org-symbol {background:#dceaf9;color:#214b7d;}
+.workspace .side-footer {background:#f1f5fc;border-color:#dee8f3;}
+.workspace .side-label {color:#7084a0;}
+.workspace .pill {border-radius:999px;}
+.workspace .pill.high,.workspace .pill.overdue,.workspace .pill.lost {color:#a44945;background:#fff0ee;}
+.workspace .pill.new,.workspace .pill.waiting_employee,.workspace .pill.pending {color:#996015;background:#fff2db;}
+.workspace .pill.qualified,.workspace .pill.won,.workspace .pill.completed,.workspace .pill.normal {color:#295c87;background:#e6f2fe;}
+.workspace .pill.low,.workspace .pill.contacted,.workspace .pill.proposal,.workspace .pill.waiting_customer {color:#6460a4;background:#eeedff;}
+.workspace .pill.resolved,.workspace .pill.archived {color:#617489;background:#edf1f6;}
+.workspace .toast {background:#1a395f;color:white;}
+@media(max-width:980px) {body.workspace .main-area {border-radius:16px;}}
+@media(max-width:540px) {
+  .workspace .v6-dashboard-first>.panel {min-height:246px;}
+  .workspace .v6-source-list {column-gap:13px;row-gap:5px;}
+  .workspace .v6-bar-name {font-size:8px;}
+  .workspace .refined-inbox .inbox-item {padding:11px 10px;}
+  .workspace .v6-metric {padding:8px 9px;}
+}
+/* Dark theme: slate-navy surfaces, readable pale text and controlled warm highlights. */
+body.workspace.dark {
+  --paper:#0d1727; --white:#182941; --surface:#1a2d47; --surface2:#203552;
+  --surface3:#263f60; --ink:#eaf1fc; --muted:#b6c5d8;
+  --line:#36506d; --accent:#86b5e5; --accentLight:#2b4667;
+  --v5-surface:#1a2d47;--v5-line:#36506d;--v6-ink:#eaf1fc;
+  background:#0a1424;color:#ecf3ff;color-scheme:dark;
+}
+body.workspace.dark .main-area {background:#14243b;border-color:#2a4160;box-shadow:0 18px 40px #02091435;}
+body.workspace.dark .sidebar {background:#152640;border-color:#344b69;}
+body.workspace.dark .topbar.v6-topbar {border-color:#344c69;}
+body.workspace.dark .v6-top-nav .v6-nav-link:not(.active) {color:#c6d2e3;}
+body.workspace.dark .v6-top-nav .v6-nav-link.active {background:#e2ab56;color:#172944;}
+body.workspace.dark .v6-top-nav .v6-nav-link:not(.active):hover {background:#254062;color:#fff;}
+body.workspace.dark .global-search,body.workspace.dark .topbar .icon-button,body.workspace.dark .profile-chip {background:#233853;border-color:#385775;color:#eaf2ff;}
+body.workspace.dark .global-search input {color:#eaf2ff;}
+body.workspace.dark .v6-page-top h1,body.workspace.dark .page-header h1,body.workspace.dark .v6-panel-heading h2,body.workspace.dark .panel-head h3,body.workspace.dark .v6-metric-main,body.workspace.dark .v5-mini-stat strong {color:#eff5ff;}
+body.workspace.dark .v6-page-top p,body.workspace.dark .page-header p,body.workspace.dark .v6-panel-heading p {color:#b2c1d5;}
+body.workspace.dark .panel,body.workspace.dark .v6-metric,body.workspace.dark .v5-mini-stat,body.workspace.dark .lr7-stat,body.workspace.dark .lr7-team-member,body.workspace.dark .v5-kanban-card {background:#1a2d47;color:#eaf1fc;border-color:#35506e;box-shadow:none;}
+body.workspace.dark .v6-metric-label,body.workspace.dark .v6-client-main strong {color:#e7f0fe;}
+body.workspace.dark .v6-client {background:#213752;border-color:#3b5877;color:#edf4ff;}
+body.workspace.dark .v6-client:hover {background:#2b4566;}
+body.workspace.dark .v6-client-icon,body.workspace.dark .person-icon,body.workspace.dark .inbox-avatar,body.workspace.dark .lr7-initials {background:#315477;color:#e7f3ff;}
+body.workspace.dark .v6-client-detail strong {color:#a4d9fc;}
+body.workspace.dark .v6-client-detail small,body.workspace.dark .v6-client-main small {color:#b7c8dd;}
+body.workspace.dark .v6-bar-track {background:repeating-linear-gradient(165deg,#213752 0 5px,#2a415e 5px 6px,#243b59 6px 10px);border-color:#3a5778;}
+body.workspace.dark .v6-bar-count {background:#f2b45d;color:#15263f;}
+body.workspace.dark .v6-ring-center strong,body.workspace.dark .v6-source-val {color:#edf4ff!important;}
+body.workspace.dark .v6-ring-center span,body.workspace.dark .v6-source-name {color:#cad7e8;}
+body.workspace.dark .v6-progress {background:#2b4260;border-color:#395675;}
+body.workspace.dark .v6-metric-icon,body.workspace.dark .v6-text-link,body.workspace.dark .link {color:#95caed;}
+body.workspace.dark .btn-primary,body.workspace.dark .btn-dark,body.workspace.dark .refined-chat .chat-compose .btn {background:#e5a84e;color:#1b2d45;border-color:#e5a84e;}
+body.workspace.dark .btn-primary:hover,body.workspace.dark .btn-dark:hover {background:#f5c37a;border-color:#f5c37a;}
+body.workspace.dark .btn-ghost,body.workspace.dark .btn-light {background:#2a4260;color:#e7f0ff;border-color:#466383;}
+body.workspace.dark .btn-ghost:hover {background:#325074;}
+body.workspace.dark .v6-live-label {background:#2b415b;border-color:#3b5572;color:#c7def5;}
+body.workspace.dark .demo-banner {background:#243b58;border-color:#355678;color:#d1e4fa;}
+body.workspace.dark .demo-banner strong,body.workspace.dark .demo-banner button {color:#c6e1ff;}
+body.workspace.dark input,body.workspace.dark select,body.workspace.dark textarea {background:#243a56;border-color:#3d5a79;color:#f0f6ff;}
+body.workspace.dark .crm-filterbar,body.workspace.dark .refined-table .data-table thead th {background:#203450;border-color:#36506e;}
+body.workspace.dark .crm-filterbar select,body.workspace.dark .pipeline-controls select,body.workspace.dark .table-assignee {background:#253c5a;color:#f1f6ff;border-color:#476484;}
+body.workspace.dark .refined-table tr:hover td {background:#273f5d;}
+body.workspace.dark .refined-table .data-table th {color:#bdd0e5;}
+body.workspace.dark .count-chip,body.workspace.dark .row-details,body.workspace.dark .lr8-label {background:#2d4969;color:#d7eaff;border-color:#3b5878;}
+body.workspace.dark .refined-inbox {background:#1a2d47;border-color:#35516e;}
+body.workspace.dark .refined-inbox .inbox-list,body.workspace.dark .refined-inbox .chat-window,body.workspace.dark .refined-inbox .profile-panel {background:#203653;border-color:#395575;}
+body.workspace.dark .refined-inbox .inbox-item {color:#e5f0ff;}
+body.workspace.dark .refined-inbox .inbox-item:hover {background:#294460;}
+body.workspace.dark .refined-inbox .inbox-item.active {background:#315273;border-color:#54789a;}
+body.workspace.dark .refined-inbox .inbox-filters .filter-chip {background:#243b5a;color:#d2e3f4;border-color:#456180;}
+body.workspace.dark .refined-inbox .inbox-filters .filter-chip.active {background:#e3ac5b;color:#192c45;border-color:#e3ac5b;}
+body.workspace.dark .refined-chat .chat-head,body.workspace.dark .refined-chat .chat-compose {background:#203653;border-color:#3b5572;}
+body.workspace.dark .refined-chat .chat-messages {background:linear-gradient(180deg,#1d314c,#223a5b);}
+body.workspace.dark .refined-chat .bubble.outgoing {background:#3d719f;color:#fff;}
+body.workspace.dark .refined-chat .bubble.incoming {background:#304963;color:#edf5ff;}
+body.workspace.dark .refined-chat .bubble.note {background:#55482e;color:#fff0ce;}
+body.workspace.dark .refined-profile {background:#223956!important;}
+body.workspace.dark .refined-profile .profile-section {border-color:#3a5573;}
+body.workspace.dark .refined-profile .profile-section h4,body.workspace.dark .refined-profile .profile-field strong {color:#c9dffa;}
+body.workspace.dark .v6-assignment-tools {background:#243b5a;border-color:#375575;}
+body.workspace.dark .v6-assignment-tools span {color:#b3cfe8;}
+body.workspace.dark .pipeline-summary .pipeline-summary-primary {background:linear-gradient(125deg,#243c60,#315e8e);}
+body.workspace.dark .pipeline-summary-secondary strong {color:#f0f5ff;}
+body.workspace.dark .kanban-col,body.workspace.dark .v5-kanban-col {background:#182b43;border-color:#344b6b;}
+body.workspace.dark .reply-card,body.workspace.dark .lr7-member-numbers>div {background:#213752;border-color:#3a5473;}
+body.workspace.dark .reply-eyebrow {background:#34516f;color:#d8e9ff;}
+body.workspace.dark .lr8-check,body.workspace.dark .lr8-schedule,body.workspace.dark .lr8-day span,body.workspace.dark .lr8-audit-search {background:#243a56;border-color:#3b5676;}
+body.workspace.dark .lr8-day input:checked+span {background:#3c5778;border-color:#89b6e0;color:#e8f5ff;}
+body.workspace.dark .lr8-policy-step b,body.workspace.dark .lr8-event-icon {background:#35516f;color:#d8ebff;}
+body.workspace.dark .lr7-loadtrack {background:#2b4261;border-color:#3f5a79;}
+body.workspace.dark .lr7-notify-icon {background:#304763;color:#d2e4f8;}
+body.workspace.dark .lr7-notification-item.is-unread {background:linear-gradient(90deg,#2a4665,transparent 72%);}
+body.workspace.dark .lr7-notification-item.is-unread .lr7-notify-icon {background:#38597b;color:#f0c684;}
+body.workspace.dark .lr7-switch-tabs button.active {background:#e3ad58;color:#1e3048;}
+body.workspace.dark .nav-item.active {background:#e5ab59;color:#1a2d49;}
+body.workspace.dark .org-switch,body.workspace.dark .side-footer {background:#233b58;border-color:#3a5777;}
+body.workspace.dark .org-symbol {background:#345878;color:#eef6ff;}
+body.workspace.dark .pill.high,body.workspace.dark .pill.overdue,body.workspace.dark .pill.lost {background:#613e46;color:#ffc2ba;}
+body.workspace.dark .pill.new,body.workspace.dark .pill.waiting_employee,body.workspace.dark .pill.pending {background:#59482e;color:#ffe0aa;}
+body.workspace.dark .pill.qualified,body.workspace.dark .pill.won,body.workspace.dark .pill.completed,body.workspace.dark .pill.normal {background:#294b67;color:#a8ddff;}
+body.workspace.dark .pill.low,body.workspace.dark .pill.contacted,body.workspace.dark .pill.proposal,body.workspace.dark .pill.waiting_customer {background:#3d3d6b;color:#d3cfff;}
+body.workspace.dark .pill.resolved,body.workspace.dark .pill.archived {background:#33475d;color:#cedbea;}
+/* Final contrast adjustments found in the 1440px light/dark review. */
+body.workspace.dark .v6-bar-name {color:#c5d5e9;}
+body.workspace.dark .v6-metric-note {color:#b7c7de;}
+body.workspace.dark .v6-metric-label {color:#e2edfb;}
+body.workspace.dark .v6-source-name {color:#d7e5f6;}
+body.workspace.dark .v6-client-chevron {color:#f3c477;}
+body.workspace.dark .refined-inbox .inbox-item-head small,body.workspace.dark .refined-inbox .preview-text,
+body.workspace.dark .refined-profile .profile-field span {color:#b8cadd;}
+body.workspace.dark .lr7-caption,body.workspace.dark .lr8-helper {color:#bacbe0;}

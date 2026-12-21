@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#132944"><title>LeadRescue 011 · Workspace</title><link rel="stylesheet" href="/static/workspace.bundle.css"></head>
+<body class="workspace">
+<div id="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><span class="brand-logo">L<span class="logo-dot"></span></span><span>leadrescue<span class="brand-period">.</span></span></a>
+    <div class="org-switch" id="org-switch" role="button" tabindex="0" data-action="org-switch" title="Switch organization"><span class="org-symbol">N</span><div><strong id="org-name">Workspace</strong><small id="org-plan">Loading…</small></div><span class="arrow-down">⌄</span></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav id="side-nav"></nav>
+    <div class="side-bottom"><div class="side-label">PREFERENCES</div><nav id="bottom-nav"></nav><div class="side-footer"><div class="avatar" id="user-avatar">AM</div><div><strong id="user-name">Account</strong><small id="user-role">Owner</small></div><button type="button" class="icon-button" title="Sign out" data-action="logout">↪</button></div></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main-area">
+    <header class="topbar v6-topbar">
+      <a class="brand v6-top-brand" href="/" aria-label="LeadRescue home"><span class="brand-logo">L<span class="logo-dot"></span></span><span>leadrescue<span class="brand-period">.</span></span></a>
+      <nav class="v6-top-nav" aria-label="Primary navigation">
+        <button type="button" data-view="dashboard" class="v6-nav-link">Overview</button>
+        <button type="button" data-view="inbox" class="v6-nav-link">Inbox</button>
+        <button type="button" data-view="leads" class="v6-nav-link">Clients</button>
+        <button type="button" data-view="pipeline" class="v6-nav-link">Pipeline</button>
+        <button type="button" data-view="followups" class="v6-nav-link">Tasks</button>
+        <button type="button" data-action="toggle-sidebar" class="v6-nav-link v6-more" aria-label="Open all modules">All modules <span aria-hidden="true">⌄</span></button>
+      </nav>
+      <div class="topbar-center"><label class="global-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Search clients…" aria-label="Search clients"></label></div>
+      <div class="topbar-actions">
+        <button class="icon-button" data-action="theme" aria-label="Toggle theme" title="Toggle theme" id="theme-btn"></button>
+        <button class="icon-button notif-button" data-view="notifications" aria-label="Notifications"><span id="bell-slot"></span><i id="notify-dot"></i></button>
+        <div class="profile-chip"><span class="avatar top-avatar" id="avatar-top">AM</span><div class="profile-meta"><strong id="profile-name-top">Account</strong><small id="profile-role-top">Owner</small></div></div>
+        <button class="icon-button v6-mobile-menu" data-action="toggle-sidebar" aria-label="Open workspace menu">☰</button>
+      </div>
+      <div class="v6-visually-hidden" aria-hidden="true"><span id="crumb-parent">Workspace</span><span id="crumb-page">Overview</span></div>
+    </header>
+    <div class="content" id="content"><div class="loading-skeleton">Loading your workspace…</div></div>
+  </main>
+</div>
+<div id="modal-root"></div><div id="toast-root" aria-live="polite"></div>
+
+<script src="/static/workspace.bundle.js" defer></script></body></html>
