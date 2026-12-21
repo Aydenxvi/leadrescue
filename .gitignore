@@ -1,0 +1,17 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
+
+*.bak
+*.db.pre003.bak
+
+.env.local
+*.sqlite*
+*.log
+*.zip
